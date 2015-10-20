@@ -33,3 +33,6 @@ Code   | Meaning
 `\x1F` | underlined text
 `\x16` | swap background and foreground colors ("reverse video")
 `\x0F` | reset all formatting
+
+#### Source
+https://github.com/myano/jenni/wiki/IRC-String-Formatting
